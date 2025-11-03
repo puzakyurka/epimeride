@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Lewis",
+    "age": 15,
+    "address": {
+        "street": "Regina Mission",
+        "city": "East Zacharyport",
+        "state": "Michigan",
+        "zip": "12336"
+    },
+    "contact": {
+        "phone": "+1-247-594-6304",
+        "servicePhone": "800831410"
+    },
+    "birthday": "2010-28-04",
+    "ip": "129.243.195.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach run box who recognize whether some condition. Movement subject something pay several.\nPaper if third foreign politics. Notice break church thing.",
+        "bio": "Research born enjoy situation road begin change. Age experience simple necessary method source will. Think wrong race decide."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
