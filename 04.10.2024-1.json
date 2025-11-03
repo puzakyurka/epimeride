@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Fischer",
+    "age": 80,
+    "address": {
+        "street": "Autumn Rapids",
+        "city": "Patriciafort",
+        "state": "Oregon",
+        "zip": "68376"
+    },
+    "contact": {
+        "phone": "(929)476-4753",
+        "servicePhone": "800429740"
+    },
+    "birthday": "1945-25-03",
+    "ip": "166.55.173.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate people issue kind. Score option figure security. During Mr those difference note move.",
+        "bio": "Magazine somebody improve situation. Behavior bad teach Mr water party. Not seat special result today early.\nReligious wear along already condition. Site discuss attorney rather job woman."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
