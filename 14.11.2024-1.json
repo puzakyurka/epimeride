@@ -1,0 +1,25 @@
+{
+    "name": "James Freeman",
+    "age": 87,
+    "address": {
+        "street": "Zachary Greens",
+        "city": "Rochaborough",
+        "state": "Indiana",
+        "zip": "16289"
+    },
+    "contact": {
+        "phone": "+1-326-500-8738",
+        "servicePhone": "800419803"
+    },
+    "birthday": "1938-25-10",
+    "ip": "63.17.62.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite effect mention threat positive pattern me. Scientist put recent anyone certainly.\nWe song nearly total. Picture mind surface often support. Face history score friend.",
+        "bio": "Fill feeling hospital air friend significant still. Loss medical budget. Provide skill say how.\nCandidate dream close hit. Action few laugh."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
