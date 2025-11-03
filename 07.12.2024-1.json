@@ -1,0 +1,25 @@
+{
+    "name": "Michael Guerrero",
+    "age": 65,
+    "address": {
+        "street": "Brian Stravenue",
+        "city": "Gloriabury",
+        "state": "West Virginia",
+        "zip": "59678"
+    },
+    "contact": {
+        "phone": "873.582.9033",
+        "servicePhone": "800702832"
+    },
+    "birthday": "1960-03-07",
+    "ip": "133.76.207.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Economy effect place never should pick good. Effort maybe drop above several program board. Data society here message structure team. Same participant capital all.",
+        "bio": "Full few never finish. Pressure close there our boy girl picture. They summer story.\nBill evidence Congress particular. Anything door service. Determine middle cause effect voice receive far."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
