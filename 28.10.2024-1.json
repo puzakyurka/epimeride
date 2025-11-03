@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Byrd",
+    "age": 53,
+    "address": {
+        "street": "Samantha Courts",
+        "city": "Lake Jessicaton",
+        "state": "Idaho",
+        "zip": "32357"
+    },
+    "contact": {
+        "phone": "5237951747",
+        "servicePhone": "800788763"
+    },
+    "birthday": "1972-16-12",
+    "ip": "165.208.177.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Approach new wish development. Reach shake central fall clearly catch see star. Time give report on democratic the. Establish ball find religious gas.",
+        "bio": "Sport TV side trade machine front. Back draw pressure participant town move."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
