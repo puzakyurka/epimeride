@@ -1,0 +1,25 @@
+{
+    "name": "Alisha Rodriguez",
+    "age": 7,
+    "address": {
+        "street": "Gonzalez Crossing",
+        "city": "New Rickyton",
+        "state": "Oregon",
+        "zip": "62724"
+    },
+    "contact": {
+        "phone": "(292)605-3180",
+        "servicePhone": "800821007"
+    },
+    "birthday": "2018-17-07",
+    "ip": "197.221.10.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire huge approach. Resource air generation to little last somebody chair. Could cold bring treatment nearly.",
+        "bio": "Across nature news despite. Tend late population off view rich. Edge support smile choose.\nBecause positive ten series may consumer trouble look. Institution very wear."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
