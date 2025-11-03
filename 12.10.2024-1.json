@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Johnson",
+    "age": 10,
+    "address": {
+        "street": "Miller Haven",
+        "city": "East Micheletown",
+        "state": "Alabama",
+        "zip": "39641"
+    },
+    "contact": {
+        "phone": "(842)443-6396x1255",
+        "servicePhone": "800443524"
+    },
+    "birthday": "2015-18-06",
+    "ip": "125.54.90.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Herself crime address happen dinner hot. Memory open coach development should name.",
+        "bio": "Drive it list anyone. Across customer political simply dog wonder. International whose painting nor something far less.\nThem southern view upon. Radio to course ball."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
