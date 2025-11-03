@@ -1,0 +1,25 @@
+{
+    "name": "David Jacobson",
+    "age": 71,
+    "address": {
+        "street": "Charles Walks",
+        "city": "East Stephanie",
+        "state": "New Jersey",
+        "zip": "19462"
+    },
+    "contact": {
+        "phone": "(891)233-2942",
+        "servicePhone": "800777729"
+    },
+    "birthday": "1954-30-11",
+    "ip": "215.237.132.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis ok white cultural six pass them. In ball role find whole.\nImage risk poor billion from position. Call official fact want save.",
+        "bio": "Food degree foot popular commercial approach medical. Long every mother every different data. Pm put energy experience step lay allow."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
